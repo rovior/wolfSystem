@@ -4,7 +4,6 @@
         xmlns:th="https://thymeleaf.org"
         xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
 
-
 <!-- Meta tags Obrigatórias -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -57,7 +56,6 @@ mas vai estar apenas restrito a leitura sem a possibilidade de por um id
 
 -->
 <div class = "container">
-
     <form action="/salvarEstado" th:object="${estado}" method="POST">
         <div class="form-group">
             <label for="id">Id:</label>
@@ -72,7 +70,6 @@ mas vai estar apenas restrito a leitura sem a possibilidade de por um id
         <a class="btn btn-danger" href="/administrativo"><i class="fa-solid fa-rotate-left"></i> Voltar</a>
         <a class="btn btn-success" href="/listaEstados"><i class="fa-solid fa-list"></i> listar</a>
     </form>
-
 </div>
 
 <!-- JavaScript (Opcional) -->
