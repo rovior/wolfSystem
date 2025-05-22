@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.controller;
 
 import com.projeto.sistema.modelos.Entrada;
@@ -116,3 +118,6 @@ public class EntradaControle {
         this.listaItemEntrada = listaItemEntrada;
     }
 }
+
+
+ */

@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.controller;
 
 import com.projeto.sistema.modelos.Fornecedor;
@@ -69,3 +71,6 @@ public class FornecedorControle {
     }
 }
 
+
+
+ */

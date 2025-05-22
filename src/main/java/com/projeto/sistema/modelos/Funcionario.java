@@ -1,3 +1,7 @@
+/*
+
+
+
 package com.projeto.sistema.modelos;
 
 import com.fasterxml.jackson.annotation.JsonAnyGetter;
@@ -25,7 +29,8 @@ public class Funcionario implements Serializable {
     private String email;
     private String funcao;
 
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.EAGER) //carrega cidades automaticamnete
+    @JoinColumn(name = "cidade_id") //nome da clone no banco dee dados
     private Cidade cidade;
 
     public int getId() {
@@ -113,3 +118,6 @@ public class Funcionario implements Serializable {
     }
 }
 
+
+
+ */

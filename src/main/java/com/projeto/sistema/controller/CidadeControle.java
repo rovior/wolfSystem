@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.controller;
 
 import com.projeto.sistema.modelos.Cidade;
@@ -67,3 +69,7 @@ public class CidadeControle {
         return cadastrar(new Cidade());
     }
 }
+
+
+
+ */

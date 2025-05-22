@@ -1,3 +1,6 @@
+
+
+/*
 package com.projeto.sistema.modelos;
 
 import jakarta.persistence.*;
@@ -82,3 +85,6 @@ public class Entrada implements Serializable {
         this.funcionario = funcionario;
     }
 }
+
+
+ */

@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.repositorios;
 
 import com.projeto.sistema.modelos.ItemEntrada;
@@ -11,3 +13,6 @@ public interface ItemEntradaRepositorio extends JpaRepository<ItemEntrada, Long>
     @Query("SELECT i FROM ItemEntrada i WHERE i.entrada.id = ?1")
     List<ItemEntrada> findByEntradaId(Long id);
 }
+
+
+ */

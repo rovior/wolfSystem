@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.modelos;
 
 import jakarta.persistence.*;
@@ -39,3 +41,6 @@ public class Cidade implements Serializable {
         return serialVersionUID;
     }
 }
+
+
+ */

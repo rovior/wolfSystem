@@ -16,7 +16,7 @@ public class configuracaoBD{
         DriverManagerDataSource dataSource = new DriverManagerDataSource();
         dataSource.setDriverClassName("org.postgresql.Driver"); //declara as configurações de acesso
         dataSource.setUrl("jdbc:postgresql://localhost:5432/loja");
-        dataSource.setUsername("root");//usuario
+        dataSource.setUsername("sonic");//usuario
         dataSource.setPassword("2001");//senha
         return dataSource;
     }
@@ -27,14 +27,13 @@ public class configuracaoBD{
         adapter.setDatabase(Database.POSTGRESQL); //driver do banco
         adapter.setShowSql(true); //mostrar no console o sql, é interessante
         adapter.setGenerateDdl(true);
-       // adapter.setDatabasePlatform("org.hibernate.dialect.PostgreSQLDialect");
+        adapter.setDatabasePlatform("org.hibernate.dialect.PostgreSQLDialect");
         adapter.setPrepareConnection(true);
         return adapter;
     }
 }
 
 /*
-
     DIFERENÇA ENTRE O JPA E O HIBERNATE
 
     1. JPA (java presistence api)
@@ -56,10 +55,5 @@ public class configuracaoBD{
         Oferece muitos recursos avançados que vão além do que a JPA especifica, como
         cahe de segundo nível, mapeamento de herança, e suporte a queries nativas
         SQL
-
-
-
-
-
 
  */

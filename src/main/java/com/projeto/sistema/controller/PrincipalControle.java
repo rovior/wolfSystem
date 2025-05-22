@@ -1,3 +1,4 @@
+
 package com.projeto.sistema.controller;
 
 import org.springframework.stereotype.Controller;
@@ -10,9 +11,11 @@ public class PrincipalControle {
     public String acessarPrincipal() {
         return "administrativo/home";
     }
-
-
 }
+
+/*
+AQUI TEMOS A CLASSE PRINCIPAL QUE CHAMA HOME.HTML
+ */
 
 
 /*
@@ -65,3 +68,5 @@ ao trabalhar com este IDE:
 Você pode personalizar esses atalhos indo em File -> Settings -> Keymap
  para ajustar conforme sua preferência.
  */
+
+

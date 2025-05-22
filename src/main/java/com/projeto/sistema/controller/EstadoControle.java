@@ -1,3 +1,5 @@
+
+/*
 package com.projeto.sistema.controller;
 
 import com.projeto.sistema.modelos.Estado;
@@ -62,3 +64,6 @@ public class EstadoControle {
         return cadastrar(new Estado());
     }
 }
+
+
+ */

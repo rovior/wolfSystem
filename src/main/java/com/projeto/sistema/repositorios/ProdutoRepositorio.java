@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.repositorios;
 
 import com.projeto.sistema.modelos.Produto;
@@ -7,3 +9,6 @@ public interface ProdutoRepositorio extends JpaRepository<Produto, Long> {
 
 
 }
+
+
+ */

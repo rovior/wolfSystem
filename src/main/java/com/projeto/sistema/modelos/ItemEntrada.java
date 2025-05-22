@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.modelos;
 
 import jakarta.persistence.*;
@@ -45,3 +47,6 @@ public class ItemEntrada implements Serializable {
     public Produto getProduto() {return produto;    }
     public void setProduto(Produto produto) {this.produto = produto;    }
 }
+
+
+ */

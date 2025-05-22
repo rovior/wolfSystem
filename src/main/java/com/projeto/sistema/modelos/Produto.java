@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.modelos;
 
 import jakarta.persistence.*;
@@ -66,3 +68,6 @@ public class Produto implements Serializable {
     }
 
 }
+
+
+ */

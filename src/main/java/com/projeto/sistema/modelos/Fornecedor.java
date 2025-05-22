@@ -1,3 +1,5 @@
+/*
+
 package com.projeto.sistema.modelos;
 
 import jakarta.persistence.*;
@@ -77,4 +79,7 @@ public class Fornecedor implements Serializable {
 
 
 }
+
+
+ */
 
